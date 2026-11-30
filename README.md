@@ -131,6 +131,11 @@ several failed and are reported as failures, and one result I first read as sign
 the registered multiple-comparison correction. This repository packages that discipline so an agent
 follows it by default.
 
+## Related
+
+[didit](https://github.com/coalfire-create/didit): the same question for coding agents. Your agent says
+"Fixed!"; how often was it? Audits your local Claude Code and Codex transcripts.
+
 ## 한국어 요약
 
 AI 에이전트가 밤새 실험을 100번 돌리고 "1% 개선"이라고 보고하면, 그중 상당수는 시드 운이에요.
