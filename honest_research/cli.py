@@ -320,6 +320,11 @@ def cmd_verify(args, root: Path, led: Ledger) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):   # Windows consoles default to a legacy code page
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     ap = argparse.ArgumentParser(prog="hr", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--version", action="version", version=f"honest-autoresearch {__version__}")
     ap.add_argument("-C", "--root", default=".", help="project root (default: current directory)")
