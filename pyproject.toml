@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honest-autoresearch"
+version = "0.1.0"
+description = "Keep AI research agents honest: sealed plans, fresh confirm seeds, multi-seed gates and a tamper-evident ledger that keeps every failure."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Jeonghan Lee" }]
+dependencies = []
+keywords = ["autoresearch", "ai-agents", "reproducibility", "preregistration", "claude-code", "skills"]
+
+[project.scripts]
+hr = "honest_research.cli:main"
+
+[tool.setuptools]
+packages = ["honest_research"]

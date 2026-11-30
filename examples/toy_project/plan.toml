@@ -1,0 +1,13 @@
+id = "warmup-2x"
+question = "Does doubling the LR warmup lower validation loss?"
+prediction = "A small gain; zero would not surprise me."
+metric = "val_loss"
+direction = "lower"
+min_effect = 0.002
+alpha = 0.05
+dev_seeds = [0, 1]
+confirm_seeds = [100, 101, 102, 103, 104, 105]
+baseline_cmd = "python3 train.py --seed {seed}"
+candidate_cmd = "python3 train.py --seed {seed} --warmup 2"
+metric_regex = 'val_loss:\s*([-0-9.eE]+)'
+files = ["train.py"]
