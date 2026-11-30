@@ -1,5 +1,7 @@
 # honest-autoresearch
 
+[![tests](https://github.com/coalfire-create/honest-autoresearch/actions/workflows/test.yml/badge.svg)](https://github.com/coalfire-create/honest-autoresearch/actions/workflows/test.yml) ![python](https://img.shields.io/badge/python-3.11%2B-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+
 **Your research agent ran 100 experiments overnight and reports a 1% gain. How much of it is real?**
 
 AI agents now run experiment loops on their own ([karpathy/autoresearch](https://github.com/karpathy/autoresearch)
