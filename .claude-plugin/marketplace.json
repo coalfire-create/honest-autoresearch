@@ -1,6 +1,9 @@
 {
   "name": "honest-autoresearch",
-  "owner": { "name": "Jeonghan Lee" },
+  "description": "Pre-registration and multi-seed gates for AI research agents.",
+  "owner": {
+    "name": "Jeonghan Lee"
+  },
   "plugins": [
     {
       "name": "honest-autoresearch",
