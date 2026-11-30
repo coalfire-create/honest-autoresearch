@@ -1,0 +1,11 @@
+{
+  "name": "honest-autoresearch",
+  "owner": { "name": "Jeonghan Lee" },
+  "plugins": [
+    {
+      "name": "honest-autoresearch",
+      "source": "./",
+      "description": "Keep research agents honest: sealed plans, fresh confirm seeds, multi-seed gates, a tamper-evident ledger."
+    }
+  ]
+}

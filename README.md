@@ -23,6 +23,8 @@ reports their noise as progress.
 
 No dependencies. Python 3.11+. Works with any command that prints a number.
 
+![honest-autoresearch demo](docs/demo.gif)
+
 ## The problem in one table
 
 `python examples/noise_demo.py` simulates 200 overnight sessions of 100 proposed changes each
@@ -98,9 +100,14 @@ For karpathy/autoresearch, [`integrations/autoresearch/program_honest.md`](integ
 replaces the experiment-loop section of `program.md`: a cheap one-run screen, a 5-seed gate, and one sealed
 confirmation of the final code against the start on seeds no gate used.
 
-### As a Claude Code / Codex skill
+### As a Claude Code plugin or skill
 
-Copy `skills/honest-autoresearch/` into `~/.claude/skills/` (or your agent's skills folder). The skill tells
+```
+/plugin install honest-autoresearch --marketplace coalfire-create/honest-autoresearch
+```
+
+This adds the skill and a `/honest-report` command. For Codex or other agents, copy
+`skills/honest-autoresearch/` into the agent's skills folder. The skill tells
 the agent to seal before looking, never keep a change on one run, and report every verdict including
 failures.
 

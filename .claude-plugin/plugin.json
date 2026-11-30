@@ -1,0 +1,11 @@
+{
+  "name": "honest-autoresearch",
+  "description": "Stops keep-if-better agent loops from reporting seed noise as progress: seal the plan, judge on fresh seeds, keep every failure.",
+  "version": "0.1.0",
+  "author": { "name": "Jeonghan Lee" },
+  "homepage": "https://github.com/coalfire-create/honest-autoresearch",
+  "repository": "https://github.com/coalfire-create/honest-autoresearch",
+  "license": "MIT",
+  "keywords": ["autoresearch", "experiments", "reproducibility", "preregistration"],
+  "skills": ["./skills/honest-autoresearch"]
+}
