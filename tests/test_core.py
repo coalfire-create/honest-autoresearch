@@ -52,7 +52,8 @@ class Workflow(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp())
         shutil.copy(ROOT / "examples" / "toy_project" / "train.py", self.root / "train.py")
-        plan = (ROOT / "examples" / "toy_project" / "plan.toml").read_text().replace("python3", sys.executable)
+        exe = sys.executable.replace("\\", "\\\\")   # TOML basic strings need escaped backslashes (Windows paths)
+        plan = (ROOT / "examples" / "toy_project" / "plan.toml").read_text().replace("python3", exe)
         (self.root / "plan.toml").write_text(plan)
         self.plan = str(self.root / "plan.toml")
 
